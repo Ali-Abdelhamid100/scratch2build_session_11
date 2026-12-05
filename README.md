@@ -15,8 +15,6 @@ Real APIs fail: IDs go missing, servers crash, connections drop. This session sh
 - [Getting Started](#getting-started)
 - [Session Path](#session-path)
 - [Key Idea](#key-idea)
-- [Resources](#resources)
-
 ---
 
 ## Skills Practiced
