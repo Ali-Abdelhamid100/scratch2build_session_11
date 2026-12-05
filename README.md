@@ -87,12 +87,3 @@ fetch(url)
 
 Three rules for every request: **wait** for the promise (`await`), **check** the HTTP status (`response.ok`), **catch** whatever goes wrong (`try / catch`).
 
-## Resources
-
-- [MDN – Using the Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
-- [MDN – `Response.ok`](https://developer.mozilla.org/en-US/docs/Web/API/Response/ok)
-- [MDN – `async function`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
-- [MDN – `try...catch`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch)
-- [JavaScript.info – Fetch](https://javascript.info/fetch)
-- [JavaScript.info – Async/await](https://javascript.info/async-await)
-- [Chrome DevTools – Network features reference](https://developer.chrome.com/docs/devtools/network/reference)
