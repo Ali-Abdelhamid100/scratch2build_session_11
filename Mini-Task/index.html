@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>S2B Week 6 · Diagnostic Mini-Task</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <main class="container">
+            <header>
+                <p class="kicker">Scratch2Build · Session 11 Live Diagnostic</p>
+                <h1>REST API Fault-Tolerance Inspector</h1>
+                <p class="subtitle">
+                    Fix <code>mini-task/fetch-bug.js</code> so valid requests
+                    render JSON and HTTP 404/network errors trigger a clean
+                    error state.
+                </p>
+            </header>
+            <div class="controls">
+                <button id="btn-valid" type="button">
+                    1. Fetch Valid Post (HTTP 200)
+                </button>
+                <button id="btn-not-found" type="button" class="btn-warn">
+                    2. Fetch Missing Post (HTTP 404)
+                </button>
+                <button id="btn-network-fail" type="button" class="btn-danger">
+                    3. Simulate Network Failure
+                </button>
+            </div>
+            <section class="status-bar" aria-live="polite">
+                <span>UI State: <strong id="ui-state">IDLE</strong></span>
+                <span>HTTP Status: <strong id="http-status">—</strong></span>
+            </section>
+            <section id="output-panel" class="panel">
+                <p class="placeholder">
+                    Click any test button above and inspect Chrome DevTools
+                    (Network &amp; Console).
+                </p>
+            </section>
+        </main>
+        <script src="./fetch-bug.js"></script>
+    </body>
+</html>
